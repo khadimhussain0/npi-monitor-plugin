@@ -13,7 +13,7 @@ This repo holds only the connection files. The server runs at `https://npimonito
 /plugin install npi-monitor@npi-monitor
 ```
 
-**Cursor**: add to `~/.cursor/mcp.json`
+**Cursor (Grok Build)**: add to `~/.cursor/mcp.json`
 
 ```json
 {
