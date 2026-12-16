@@ -1,0 +1,15 @@
+{
+  "name": "npi-monitor",
+  "description": "Read-only lookup of US healthcare provider NPIs, weekly change history, Medicare PECOS enrollment, OIG LEIE exclusions, and NUCC taxonomy codes.",
+  "owner": {
+    "name": "NPI Monitor",
+    "email": "hello@npimonitor.com"
+  },
+  "plugins": [
+    {
+      "name": "npi-monitor",
+      "source": "./",
+      "description": "Read-only lookup of US healthcare provider NPIs, weekly change history, Medicare PECOS enrollment, OIG LEIE exclusions, and NUCC taxonomy codes."
+    }
+  ]
+}

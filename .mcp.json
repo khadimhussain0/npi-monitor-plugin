@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "npi-monitor": {
+      "type": "http",
+      "url": "https://npimonitor.com/mcp"
+    }
+  }
+}

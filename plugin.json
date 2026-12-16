@@ -1,0 +1,58 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "npi-monitor",
+  "version": "1.0.0",
+  "description": "Read-only lookup of US healthcare provider NPIs, weekly change history, Medicare PECOS enrollment, OIG LEIE exclusions, and NUCC taxonomy codes.",
+  "author": {
+    "name": "NPI Monitor",
+    "email": "hello@npimonitor.com",
+    "url": "https://npimonitor.com"
+  },
+  "homepage": "https://npimonitor.com/mcp",
+  "repository": "https://github.com/khadimhussain0/npi-monitor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "npi",
+    "npi lookup",
+    "npi registry",
+    "nppes",
+    "healthcare provider",
+    "pecos",
+    "oig exclusion",
+    "leie",
+    "taxonomy codes",
+    "medical billing",
+    "credentialing"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "NPI Monitor",
+        "shortDescription": "US NPI & provider lookup",
+        "longDescription": "NPI Monitor looks up US healthcare providers and organizations by National Provider Identifier (NPI). It is made for medical billing, credentialing and compliance staff who check provider details during their work.\n\nThe data is a read-only dataset that NPI Monitor builds and hosts from public federal releases: CMS NPPES (monthly full files plus weekly updates), CMS Medicare PECOS enrollment, CMS Order and Referring eligibility, the HHS-OIG exclusion list (LEIE) and the NUCC Health Care Provider Taxonomy code set.\n\nWhat it can do:\n- Look up 1 to 20 NPIs: status, name, specialty, licenses, addresses, phones, key dates, Medicare enrollment and OIG exclusion status.\n- Search active providers and organizations by name, with state, city and specialty filters.\n- Check whether a number is a valid NPI and whether it is in the registry.\n- Show the weekly change history NPI Monitor records for an NPI.\n- Find NUCC taxonomy codes by code or specialty name.\n\nEvery answer carries the date of the data and a link to the matching page on npimonitor.com.\n\nLimits: public provider registry data only, with no patient data. It cannot change an NPI record. For a deactivated NPI it shows only what CMS discloses. Exclusion status is matched by NPI only, so confirm it on the OIG website. It is not a consumer report and may not be used for employment, housing, credit or insurance screening. Not affiliated with CMS, HHS or OIG.",
+        "developerName": "NPI Monitor",
+        "category": "Healthcare",
+        "capabilities": [
+          "Look up NPI records",
+          "Search providers by name",
+          "Validate NPI numbers",
+          "Read NPI change history",
+          "Look up taxonomy codes"
+        ],
+        "websiteURL": "https://npimonitor.com",
+        "supportURL": "https://npimonitor.com/contact",
+        "privacyPolicyURL": "https://npimonitor.com/privacy",
+        "termsOfServiceURL": "https://npimonitor.com/terms",
+        "defaultPrompt": [
+          "Look up NPI 1265478291 and tell me what it is and whether it is active.",
+          "Is 1234567893 a valid NPI number, and is it in the registry?",
+          "What is the taxonomy code for family medicine?"
+        ],
+        "brandColor": "#12284A",
+        "brandColorDark": "#8FB3E8",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

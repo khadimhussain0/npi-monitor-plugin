@@ -1,0 +1,28 @@
+{
+  "name": "npi-monitor",
+  "version": "1.0.0",
+  "description": "Read-only lookup of US healthcare provider NPIs, weekly change history, Medicare PECOS enrollment, OIG LEIE exclusions, and NUCC taxonomy codes.",
+  "author": {
+    "name": "NPI Monitor",
+    "email": "hello@npimonitor.com",
+    "url": "https://npimonitor.com"
+  },
+  "homepage": "https://npimonitor.com/mcp",
+  "repository": "https://github.com/khadimhussain0/npi-monitor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "npi",
+    "npi lookup",
+    "npi registry",
+    "nppes",
+    "healthcare provider",
+    "pecos",
+    "oig exclusion",
+    "leie",
+    "taxonomy codes",
+    "medical billing",
+    "credentialing"
+  ],
+  "displayName": "NPI Monitor",
+  "logo": "assets/icon.png"
+}
