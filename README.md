@@ -1,4 +1,4 @@
-<img align="right" src="assets/icon.png" width="80" alt="NPI Monitor">
+<img src="assets/icon.png" width="80" height="80" alt="NPI Monitor">
 
 # NPI Lookup MCP Server · NPI Monitor
 
